@@ -1,0 +1,5 @@
+#!/bin/bash
+# 腾讯云 SCF Web 函数启动脚本（必须命名为 scf_bootstrap，权限 755）
+# 监听端口固定为 9000
+export PORT=9000
+node app.js

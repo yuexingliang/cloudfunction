@@ -1,0 +1,22 @@
+{
+  "name": "fortune-deepseek-scf",
+  "version": "1.0.0",
+  "description": "玄机阁 · 五行运势 - 腾讯云SCF Web函数，调用DeepSeek流式接口",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dayjs": "^1.11.13",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.4",
+    "uuid": "^11.0.3",
+    "wechatpay-axios-plugin": "^0.10.5"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
